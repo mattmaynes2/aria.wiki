@@ -21,6 +21,5 @@
 - [[Progress Report|Deliverable Progress Report]]
 - [[Poster Fair|Deliverable Poster Fair]]
 - [[Final Report|Deliverable Final Report]]
-- [[Example Project|Deliverable Example Project]]
 
 
