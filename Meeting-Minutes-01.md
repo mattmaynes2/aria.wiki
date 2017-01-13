@@ -1,0 +1,11 @@
+- Breakdown per person per milestone
+- Purchase devices and try motors then rewrite proposal to reflect the state
+- Specify the needs that motivated your choices
+- UML for the project
+	- Start with use cases then move into more technical UML diagrams
+- Checking for good code
+	- Maintainable
+	- Tested
+	- Robust
+- Concrete deliverables for every week
+- Day before meeting send updated report with accomplishments

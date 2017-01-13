@@ -1,0 +1,1 @@
+Standard Arduino LCD 2x16 LCD display is $9.95 on [Adafruit](https://www.adafruit.com/products/181) 

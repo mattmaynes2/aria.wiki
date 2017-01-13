@@ -1,0 +1,5 @@
+- Brainstormed several scenarios for a home automation system and decided on 3 to commit to for the project: light, temperature, and curtain control
+- Researched materials and devices required for each chosen scenario
+- Reworked project iterations to be more agile, allowing us to have a MVP at an earlier date
+- Generated use case diagrams for the chosen scenarios
+- Revised the proposal to include the new use cases and iterations 

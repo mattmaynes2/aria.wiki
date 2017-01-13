@@ -1,0 +1,3 @@
+We will need a chain to go on a track, which will be driven by a motor.  We can get [this](https://kitkraft.com/products/9-5mm-ball-chain-nickel-plated-20) 9.5mm chain for $5 for foot.  This should be an appropriate size to fit in the rod below.
+
+[This](http://www.sailrite.com/Curtain-Track-Ceiling-Mount-Aluminum-55-Long) is an empty track that we can put out own chain into, with a .28 inch opening width and a .49 inch internal opening width.  It costs $18.75 for 55inches of curtain track.

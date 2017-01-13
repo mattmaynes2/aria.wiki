@@ -1,0 +1,3 @@
+A progress report must be submitted to your supervisor before the last day of lectures in the fall term.  The report must make reference to your proposal, show clearly how much progress has been made, make a prediction as to how the rest of the project is likely to develop, and state any variation from the project proposal that now seems necessary.
+
+For additional suggestion, consult the pages for the Department of Electronics Roboflag project, compliments of Will Sitch.

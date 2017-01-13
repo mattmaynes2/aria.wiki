@@ -1,0 +1,2 @@
+[humidity sensor](https://www.adafruit.com/product/386) cost $5 they also have an arduino library that we could use to interface with the sensor if we choose.
+5% accurancy with humidity and +-2 C for temperature will be fine for our use cases. Upside of using this sensor is it could be used for both our temperature and humidity sensor 

@@ -1,0 +1,10 @@
+- We need to do some research on in the field of home automation
+- We need more UML - diagrams for each component and the whole system
+    - A light sensor, button and power relay
+    - The communication server and the other components
+    - The ML system and the communication server
+    - The remote, user and gateway
+    - The gateway and communication server
+    - The overall system with each subsystem
+- Need to add the UML to the proposal
+- Should focus on continually demo-able system and show Babak

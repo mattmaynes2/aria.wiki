@@ -1,0 +1,1 @@
+Use a [laser sensor](https://secure.robotshop.com/en/lidar-lite-2-laser-rangefinder-pulsedlight.html)  to detect the if the car is in the garage the cheapest one I can find that gives us the range needed to cover the garage cost ~$150 not sure how feasible this scenario is

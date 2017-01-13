@@ -1,0 +1,1 @@
+Driving the humidifiers or dehumidifier depending on the house could be done either through the thermostat or using simple humidifiers that are always on and controlled using the power relay.  

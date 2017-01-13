@@ -1,0 +1,1 @@
+No commitments this week - Midterm week

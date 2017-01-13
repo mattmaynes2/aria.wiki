@@ -1,0 +1,1 @@
+We have formalized our thoughts towards this project into a proposal draft. We were not exactly sure what format the proposal was supposed to follow. If and when you have time, would you be able to review this proposal? We would appreciate any feedback that you may have towards improving the report.
