@@ -19,6 +19,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[9 | Meeting-Minutes-09]] | November 16, 2016  | Discussion about Machine Learning     |
 | [[10| Meeting-Minutes-10]] | November 23, 2016  | No meeting - No report updates        |
 | [[11| Meeting-Minutes-11]] | November 30, 2016  | Feedback on development documentation |
+| [[12| Meeting-Minutes-12]] | January 19, 2016   | Preparation of Oral Presentation      |
 
 ## Weekly Commitments
 
