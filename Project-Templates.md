@@ -56,4 +56,4 @@ Our API documentation should use this template as a guideline for documenting co
 
 This template shows the general format for showing technical interactions in our system.
 
-[[Technical Workflow | Project-Template-API-Doc]]
+[[Technical Workflow | Project-Template-Workflow-Doc]]
