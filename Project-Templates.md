@@ -51,3 +51,9 @@ This template should be used as a skeleton when researching a domain of informat
 Our API documentation should use this template as a guideline for documenting component APIs
 
 [[API Doc Template |  Project-Template-API-Doc]]
+
+#### Technical Workflows
+
+This template shows the general format for showing technical interactions in our system.
+
+[[Technical Workflow | Project-Template-API-Doc]]
