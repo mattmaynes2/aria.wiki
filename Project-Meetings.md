@@ -36,6 +36,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[9 | Meeting-Commitments-09]] | November 16, 2016  | Integration testing and UI                        |
 | [[10| Meeting-Commitments-10]] | November 23, 2016  | Database, UI, and Gateway UDP                     |
 | [[11| Meeting-Commitments-11]] | November 30, 2016  | Z-Wave devices and UI remote control              |
+| [[12| Meeting-Commitments-12]] | January 27, 2016   | System robustness and added detail                |
 
 ## Weekly Updates
 
