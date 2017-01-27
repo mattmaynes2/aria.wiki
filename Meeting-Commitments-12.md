@@ -9,9 +9,16 @@ Also, in our report, we want to emphasis the abilities that we have already impl
 This week we will be focusing on the following tasks:
 
 - Purchases   
-    - We are going to purchase the remaining items for our scenarios to complete the demonstration we wish to provide for this system.
-- Usability
-    - We are looking at adding the ability for the system to automatically start when plugged in for ease of use
+    - We are going to purchase the remaining items for our scenarios to complete the demonstration we wish to provide      for this system.
+
+- Usability Features
+    - Our hub software should start automatically when the system is rebooted so that the user doesn't have to log in
+      to the Raspberry Pi
+    - REST API Error details should be presented to the user so that there is an indication of failures when a user
+      action is not completed successfully
+
 - Report
-    - Add more details about the data flow through the system and the interactions between devices and the communication server
+    - Add details about the data received from the Z-Wave devices 
+    - Add a more detailed discussion about the type of data we receive from devices and the UI, and a justification
+      of our choice of data persistence
 
