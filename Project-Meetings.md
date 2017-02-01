@@ -53,3 +53,4 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[9 | Meeting-Updates-09]] | November 16, 2016  | System development and device communication           |
 | [[10| Meeting-Updates-10]] | November 23, 2016  | Database, UI, and Gateway UDP                         |
 | [[11| Meeting-Updates-11]] | December 7, 2016   | Progress Report Submission                            |
+| [[12| Meeting-Updates-12]] | February 1, 2017   | Expanded scenario data and system robustness          |
