@@ -1,6 +1,6 @@
 ## What We Accomplished This Week
 
-This week we focused on strengthening the robustness of the system. While this task is far from complete, we did make some good advancements. A number of unit tests were added for the user interface and several bugs were discovered and fixed. Steps were also taken to aid in error recovery and transparency. 
+This week we focused on strengthening the robustness of the system. A number of unit tests were added for the user interface and several bugs were discovered and fixed. Steps were also taken to aid in error recovery and transparency. 
 
 For this weeks report, we have added some additional sections but are focusing on strengthening the consistency across it. A section on the implementation of the lighting scenario was added with details of the data that captured from it. It discusses how the data was used and its flow within the system. Additionally, the opening sections of the report have been filled in with some draft information that will help us focus the theme of the report. Also, the research section of the report has been moved to the appendix so that its findings may be referenced in the report and we can use it to discuss our reasoning behind a number of our design decisions.
 
