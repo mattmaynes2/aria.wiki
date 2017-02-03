@@ -8,7 +8,6 @@ Additionally, we plan on working on the report to restructure it to have a bette
 
 - Application to CSES and CUSEF funding for additional devices
 - Report refactoring to meet project requirements
-- Follow up with the Northern Nomad project group to investigate the possibility of cooperating on a demo
 - Training Sessions
     - Backend support for training session support
     - Web server endpoints for training session management
