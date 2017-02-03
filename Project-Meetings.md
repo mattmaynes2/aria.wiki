@@ -20,7 +20,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[10| Meeting-Minutes-10]] | November 23, 2016  | No meeting - No report updates        |
 | [[11| Meeting-Minutes-11]] | November 30, 2016  | Feedback on development documentation |
 | [[12| Meeting-Minutes-12]] | January 19, 2017   | Preparation of Oral Presentation      |
-| [[32| Meeting-Minutes-13]] | February 2, 2017   |
+| [[13| Meeting-Minutes-13]] | February 2, 2017   |
 
 ## Weekly Commitments
 
