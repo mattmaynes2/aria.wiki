@@ -21,6 +21,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[11| Meeting-Minutes-11]] | November 30, 2016  | Feedback on development documentation |
 | [[12| Meeting-Minutes-12]] | January 19, 2017   | Preparation of Oral Presentation      |
 | [[13| Meeting-Minutes-13]] | February 2, 2017   | Discussion on learning from data logs |
+| [[14| Meeting-Minutes-14]] | February 10, 2017  | No meeting                            |
 
 ## Weekly Commitments
 
@@ -39,6 +40,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[11| Meeting-Commitments-11]] | November 30, 2016  | Z-Wave devices and UI remote control              |
 | [[12| Meeting-Commitments-12]] | January 27, 2017   | System robustness and added detail                |
 | [[13| Meeting-Commitments-13]] | February 3, 2017   | Capturing training session                        |
+| [[14| Meeting-Commitments-14]] | February 10, 2017  | Interacting with sessions through user interface  |
 
 ## Weekly Updates
 
@@ -56,3 +58,5 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[10| Meeting-Updates-10]] | November 23, 2016  | Database, UI, and Gateway UDP                         |
 | [[11| Meeting-Updates-11]] | December 7, 2016   | Progress Report Submission                            |
 | [[12| Meeting-Updates-12]] | February 1, 2017   | Expanded scenario data and system robustness          |
+| [[13| Meeting-Updates-13]] | February 10, 2017  | No updates                                            |
+
