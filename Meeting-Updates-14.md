@@ -21,6 +21,7 @@ Finally, as we approach the end of this project, we have been outlining objectiv
 
 #### Cameron
 
+- HTTP Gateway for behaviours and sessions 
 - User interface for "behaviours" and "sessions"
 - Report refactoring
     - Report introduction
