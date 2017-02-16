@@ -6,7 +6,16 @@ The user interface for this feature is not yet complete but the major functional
 
 Another major focus over the past two weeks was a final report refactor. This refactor changed the format of the report as well as the content in various locations in order to converge on a more cohesive report. This effort is still a work in progress but the report has significantly more focus than previously.
 
+Finally, as we approach the end of this project, we have been outlining objectives for future milestones with our efforts now shifting to preparation for the poster fair and final report submission. To this end we have created a staging area that we are now experimenting with as a demo area for our project. By staging our system we are discovering more effective ways to demonstrate the system as well as determining all of the requirements that we have for the poster fair. 
+
 
 ## Who Accomplished What
 
-## Are There Any Obstacles Currently
+#### Matt
+
+- Report refactoring
+    - Report restructuring
+    - Introduction and background section editing
+- User interface for "behaviours" and "sessions"
+
+    
