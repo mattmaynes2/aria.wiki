@@ -10,6 +10,10 @@
 
 ## Meeting Discussion
 
+- Broken link on page 1
+- Need to fix report font for rendering
+- As a baseline machine learning by taking the last record of the logs to make a decision
+
 
 
 ## Post Meeting Discussion
