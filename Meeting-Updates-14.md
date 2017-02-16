@@ -15,7 +15,23 @@ Finally, as we approach the end of this project, we have been outlining objectiv
 
 - Report refactoring
     - Report restructuring
-    - Introduction and background section editing
+    - Technical and background section editing
 - User interface for "behaviours" and "sessions"
+- Appendix reference refactoring
 
+#### Cameron
+
+- User interface for "behaviours" and "sessions"
+- Report refactoring
+    - Report introduction
+
+#### Jeremy
+
+- Implementation of behaviours and sessions throughout system
+- End-to-end testing of behaviour capturing
+
+#### Peter
+
+- Upgrading database to support sessions and behaviours
+- Appendix reference refactoring
     
