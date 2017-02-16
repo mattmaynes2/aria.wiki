@@ -22,7 +22,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[12| Meeting-Minutes-12]] | January 19, 2017   | Preparation of Oral Presentation      |
 | [[13| Meeting-Minutes-13]] | February 2, 2017   | Discussion on learning from data logs |
 | [[14| Meeting-Minutes-14]] | February 10, 2017  | No meeting                            |
-| [[15| Meeting-Minutes-15]] | February 16, 2017  | Feedback on report refactor           |
+| [[15| Meeting-Minutes-15]] | February 16, 2017  | Reading week objectives               |
 
 ## Weekly Commitments
 
