@@ -42,6 +42,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[12| Meeting-Commitments-12]] | January 27, 2017   | System robustness and added detail                |
 | [[13| Meeting-Commitments-13]] | February 3, 2017   | Capturing training session                        |
 | [[14| Meeting-Commitments-14]] | February 10, 2017  | Interacting with sessions through user interface  |
+| [[15| Meeting-Commitments-15]] | February 17, 2017  | Interpreting learning logs and improving UI       |
 
 ## Weekly Updates
 
