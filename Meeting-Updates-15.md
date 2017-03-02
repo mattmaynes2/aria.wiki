@@ -36,6 +36,3 @@ For the report this week we have made more structural changes but would still li
 - Poster fair requirements meeting and staging discussions
 - Report appendix reference refactoring
 
-## Are There Any Obstacles Currently
-
-## Questions
