@@ -23,6 +23,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[13| Meeting-Minutes-13]] | February 2, 2017   | Discussion on learning from data logs |
 | [[14| Meeting-Minutes-14]] | February 10, 2017  | No meeting                            |
 | [[15| Meeting-Minutes-15]] | February 16, 2017  | Reading week objectives               |
+| [[16| Meeting-Minutes-16]] | March 3, 2017      | No meeting                            |
 
 ## Weekly Commitments
 
@@ -43,6 +44,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[13| Meeting-Commitments-13]] | February 3, 2017   | Capturing training session                        |
 | [[14| Meeting-Commitments-14]] | February 10, 2017  | Interacting with sessions through user interface  |
 | [[15| Meeting-Commitments-15]] | February 17, 2017  | Interpreting learning logs and improving UI       |
+| [[16| Meeting-Commitments-16]] | March 3, 2017      | Preparation for project demo                      |
 
 ## Weekly Updates
 
