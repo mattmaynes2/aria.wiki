@@ -10,16 +10,17 @@ Our next focus is the poster fair. As you may know, we have discussed with Daren
 
 - Matt
     - User interface for creating sessions
-    - User interface for stoping and starting the recording of sessions
+    - User interface for stopping and starting the recording of sessions
     - Report cleanup 
 
 - Cameron
-    - Machine learning algorithms
+    - Machine learning algorithms & interface
     - Testing of machine learning
     - Documentation of machine learning
 
 - Jeremy
-    - Machine learning interface
+    - Machine learning algorithms & interface
+    - Testing of machine learning
     - Documentation of machine learning
     - Data capturing in the exchange server
 
