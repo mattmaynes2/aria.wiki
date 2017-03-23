@@ -29,6 +29,7 @@
 - How are the number of sessions required for training increasing in relation to the number of sensors (linear, exponential?)
 - Can the system scale with the number of sensors/features
 - Try to show the trend with the number of features
+- Need the algorithm describe in pseudo code
 
 
 
