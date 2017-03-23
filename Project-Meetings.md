@@ -25,6 +25,7 @@ notes from the team meetings, as well as weekly to do items and any questions or
 | [[15| Meeting-Minutes-15]] | February 16, 2017  | Reading week objectives               |
 | [[16| Meeting-Minutes-16]] | March 3, 2017      | No meeting                            |
 | [[17| Meeting-Minutes-17]] | March 9, 2017      | Final draft submission                |
+| [[18| Meeting-Minutes-18]] | March 23, 2017     | After poster fair                     |
 
 ## Weekly Commitments
 
